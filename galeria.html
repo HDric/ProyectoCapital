@@ -1,23 +1,45 @@
 <!doctype html>
 <html lang="es">
 <head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Galería visual y audiovisual de los lugares más representativos de Seúl.">
   <title>Galería de Seúl</title>
   <link rel="stylesheet" href="css/estilos.css">
-  <script src="js/principal.js" defer></script><script src="js/galeria.js" defer></script>
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.1.0/model-viewer.min.js"></script>
+  <script src="js/principal.js" defer></script>
+  <script src="js/galeria.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#contenido">Ir al contenido</a>
   <header class="site-header">
     <div class="header-inner">
-      <a class="brand" href="index.html" aria-label="Seúl, inicio"><span class="brand-mark" aria-hidden="true">서울</span><span><strong>Seúl</strong><small>Una capital viva</small></span></a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav"><span class="sr-only">Abrir menú</span><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span></button>
-      <nav id="main-nav" class="main-nav" aria-label="Navegación principal"><a href="index.html">Inicio</a><a class="active" href="galeria.html" aria-current="page">Galería</a><a href="evaluacion.html">Explora y evalúa</a></nav>
+      <a class="brand" href="index.html" aria-label="Seúl, inicio">
+        <span class="brand-mark" aria-hidden="true">서울</span>
+        <span>
+          <strong>Seúl</strong>
+          <small>Una capital viva</small>
+        </span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">
+        <span class="sr-only">Abrir menú</span>
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+      </button>
+      <nav id="main-nav" class="main-nav" aria-label="Navegación principal">
+        <a href="index.html">Inicio</a>
+        <a class="active" href="galeria.html" aria-current="page">Galería</a>
+        <a href="evaluacion.html">Explora y evalúa</a>
+      </nav>
     </div>
   </header>
   <main id="contenido">
-    <header class="page-banner"><p class="eyebrow">GALERÍA VISUAL</p><h1>Miradas de Seúl</h1><p>Palacios, callejones, artesanía y paisajes urbanos.</p></header>
+    <header class="page-banner">
+      <p class="eyebrow">GALERÍA VISUAL</p>
+      <h1>Miradas de Seúl</h1>
+      <p>Palacios, callejones, artesanía y paisajes urbanos.</p>
+    </header>
     <section class="gallery-section" aria-labelledby="galeria-titulo">
       <h2 id="galeria-titulo" class="sr-only">Lugares destacados</h2>
       <div class="filter-bar" aria-label="Filtrar imágenes">
@@ -27,12 +49,66 @@
         <button class="filter-button" type="button" data-filter="naturaleza" aria-pressed="false">Naturaleza</button>
       </div>
       <div class="gallery-grid" id="gallery-grid">
-        <figure class="gallery-card" data-category="tradicion"><img src="https://images.unsplash.com/photo-1548115184-bc6544d06a58?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Arquitectura tradicional coreana junto a un paisaje urbano"><figcaption><span>01</span><div><h3>Arquitectura tradicional</h3><p>El encuentro entre herencia y modernidad.</p></div></figcaption></figure>
-        <figure class="gallery-card gallery-wide" data-category="ciudad"><img src="https://images.unsplash.com/photo-1534274988757-a28bf1a57c17?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="Vista panorámica iluminada de Seúl al anochecer"><figcaption><span>02</span><div><h3>La ciudad nocturna</h3><p>Seúl cobra una nueva intensidad después del atardecer.</p></div></figcaption></figure>
-        <figure class="gallery-card" data-category="naturaleza"><img src="https://images.unsplash.com/photo-1537938272834-6b8be32ce9d1?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Montañas verdes y paisaje natural cerca de Seúl"><figcaption><span>03</span><div><h3>Naturaleza urbana</h3><p>Senderos y montañas a pocos minutos del centro.</p></div></figcaption></figure>
-        <figure class="gallery-card" data-category="ciudad"><img src="https://images.unsplash.com/photo-1546874177-9e664107314e?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Calles modernas y torres comerciales de Corea del Sur"><figcaption><span>04</span><div><h3>Distrito de Gangnam</h3><p>Arquitectura, moda y dinamismo empresarial.</p></div></figcaption></figure>
-        <figure class="gallery-card" data-category="tradicion"><img src="https://images.unsplash.com/photo-1583245132157-cd7d7a1d48b9?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Barrio tradicional coreano con casas hanok"><figcaption><span>05</span><div><h3>Calles de hanok</h3><p>Casas tradicionales entre las pendientes de la ciudad.</p></div></figcaption></figure>
-        <figure class="gallery-card" data-category="ciudad"><img src="https://images.unsplash.com/photo-1596402184320-417e7178b2cd?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Mercado urbano con luces y puestos nocturnos"><figcaption><span>06</span><div><h3>Vida nocturna</h3><p>Mercados y pequeños restaurantes hasta tarde.</p></div></figcaption></figure>
+        <figure class="gallery-card" data-category="tradicion">
+          <img src="https://images.unsplash.com/photo-1548115184-bc6544d06a58?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Arquitectura tradicional coreana junto a un paisaje urbano">
+          <figcaption>
+            <span>01</span>
+            <div>
+              <h3>Arquitectura tradicional</h3>
+              <p>El encuentro entre herencia y modernidad.</p>
+            </div>
+          </figcaption>
+        </figure>
+        <figure class="gallery-card gallery-wide" data-category="ciudad">
+          <img src="https://images.unsplash.com/photo-1534274988757-a28bf1a57c17?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="Vista panorámica iluminada de Seúl al anochecer">
+          <figcaption>
+            <span>02</span>
+            <div>
+              <h3>La ciudad nocturna</h3>
+              <p>Seúl cobra una nueva intensidad después del atardecer.</p>
+            </div>
+          </figcaption>
+        </figure>
+        <figure class="gallery-card" data-category="naturaleza">
+          <img src="https://images.unsplash.com/photo-1537938272834-6b8be32ce9d1?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Montañas verdes y paisaje natural cerca de Seúl">
+          <figcaption>
+            <span>03</span>
+            <div>
+              <h3>Naturaleza urbana</h3>
+              <p>Senderos y montañas a pocos minutos del centro.</p>
+            </div>
+          </figcaption>
+        </figure>
+        <figure class="gallery-card" data-category="ciudad">
+          <img src="https://images.unsplash.com/photo-1546874177-9e664107314e?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Calles modernas y torres comerciales de Corea del Sur">
+          <figcaption>
+            <span>04</span>
+            <div>
+              <h3>Distrito de Gangnam</h3>
+              <p>Arquitectura, moda y dinamismo empresarial.</p>
+            </div>
+          </figcaption>
+        </figure>
+        <figure class="gallery-card" data-category="tradicion">
+          <model-viewer src="image/a_fusion_korean_house_-_hanok.glb" alt="Modelo 3D de una casa hanok tradicional coreana" camera-controls touch-action="pan-y" loading="lazy"></model-viewer>
+          <figcaption>
+            <span>05</span>
+            <div>
+              <h3>Calles de hanok</h3>
+              <p>Casas tradicionales entre las pendientes de la ciudad.</p>
+            </div>
+          </figcaption>
+        </figure>
+        <figure class="gallery-card" data-category="ciudad">
+          <img src="https://images.unsplash.com/photo-1596402184320-417e7178b2cd?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Mercado urbano con luces y puestos nocturnos">
+          <figcaption>
+            <span>06</span>
+            <div>
+              <h3>Vida nocturna</h3>
+              <p>Mercados y pequeños restaurantes hasta tarde.</p>
+            </div>
+          </figcaption>
+        </figure>
       </div>
     </section>
     <section class="video-section" aria-labelledby="video-titulo">
