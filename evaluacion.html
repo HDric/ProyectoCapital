@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Pon a prueba tus conocimientos sobre Seúl y comparte tus lugares favoritos.">
+  <title>Explora y evalúa Seúl</title>
+  <link rel="stylesheet" href="css/estilos.css">
+  <script src="js/principal.js" defer></script>
+  <script src="js/evaluacion.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Ir al contenido</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="Seúl, inicio">
+        <span class="brand-mark" aria-hidden="true">서울</span>
+        <span><strong>Seúl</strong><small>Una capital viva</small></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">
+        <span class="sr-only">Abrir menú</span>
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+      </button>
+      <nav id="main-nav" class="main-nav" aria-label="Navegación principal">
+        <a href="index.html">Inicio</a>
+        <a href="galeria.html">Galería</a>
+        <a class="active" href="evaluacion.html" aria-current="page">Explora y evalúa</a>
+      </nav>
+    </div>
+  </header>
+  <main id="contenido" class="evaluation-main">
+    <header class="page-banner compact">
+      <p class="eyebrow">TU EXPERIENCIA</p>
+      <h1>Explora y evalúa</h1>
+      <p>Comprueba lo aprendido y crea tu propia ruta por Seúl.</p>
+    </header>
+    <div class="evaluation-layout">
+      <section class="quiz-panel" aria-labelledby="quiz-title">
+        <div class="panel-heading">
+          <span>01</span>
+          <h2 id="quiz-title">Mini evaluación</h2>
+        </div>
+        <form id="quiz-form" novalidate>
+          <fieldset>
+            <legend>1. ¿A orillas de qué río se ubica Seúl?</legend>
+            <label><input type="radio" name="rio" value="han" required> Río Han</label>
+            <label><input type="radio" name="rio" value="taedong"> Río Taedong</label>
+            <label><input type="radio" name="rio" value="mekong"> Río Mekong</label>
+          </fieldset>
+          <fieldset>
+            <legend>2. ¿Qué moneda se utiliza en Corea del Sur?</legend>
+            <label><input type="radio" name="moneda" value="yen"> Yen</label>
+            <label><input type="radio" name="moneda" value="won" required> Won</label>
+            <label><input type="radio" name="moneda" value="yuan"> Yuan</label>
+          </fieldset>
+          <fieldset>
+            <legend>3. ¿Cuál de estos es un barrio tradicional de Seúl?</legend>
+            <label><input type="radio" name="barrio" value="bukchon" required> Bukchon</label>
+            <label><input type="radio" name="barrio" value="shibuya"> Shibuya</label>
+            <label><input type="radio" name="barrio" value="chinatown"> Chinatown de Bangkok</label>
+          </fieldset>
+          <button class="button button-primary" type="submit">Comprobar respuestas</button>
+          <p id="quiz-result" class="form-result" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+      <section class="plan-panel" aria-labelledby="plan-title">
+        <div class="panel-heading">
+          <span>02</span>
+          <h2 id="plan-title">Diseña tu ruta</h2>
+        </div>
+        <form id="route-form">
+          <div class="field">
+            <label for="nombre">Tu nombre</label>
+            <input id="nombre" name="nombre" type="text" required autocomplete="name" placeholder="Ej. Camila">
+          </div>
+          <div class="field">
+            <label for="interes">¿Qué te interesa explorar?</label>
+            <select id="interes" name="interes">
+              <option value="Palacios y tradición">Palacios y tradición</option>
+              <option value="Gastronomía local">Gastronomía local</option>
+              <option value="Arte y tecnología">Arte y tecnología</option>
+              <option value="Naturaleza">Naturaleza</option>
+            </select>
+          </div>
+          <fieldset class="interest-fieldset">
+            <legend>Duración de la visita</legend>
+            <label>
+              <input type="radio" name="duracion" value="Un día"> Un día
+            </label>
+            <label>
+              <input type="radio" name="duracion" value="Tres días" checked> Tres días
+            </label>
+            <label>
+              <input type="radio" name="duracion" value="Una semana"> Una semana
+            </label>
+          </fieldset>
+          <button class="button button-dark" type="submit">Crear mi ruta</button>
+        </form>
+        <aside id="route-result" class="route-result" aria-live="polite" hidden>
+          <h3>Tu ruta de Seúl</h3>
+          <p id="route-message"></p>
+        </aside>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer"><div><p class="footer-brand">Seúl<span aria-hidden="true"> · </span>서울</p><p>Blog educativo creado con HTML, CSS y JavaScript.</p></div><nav aria-label="Navegación del pie"><a href="index.html">Inicio</a><a href="galeria.html">Galería</a><a href="evaluacion.html">Evaluación</a></nav></footer>
+</body>
+</html>
