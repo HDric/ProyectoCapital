@@ -7,20 +7,29 @@ document.addEventListener("DOMContentLoaded", () => {
       event.preventDefault();
       const answers = {
         rio: new FormData(quizForm).get("rio"),
-        moneda: new FormData(quizForm).get("moneda"),
-        barrio: new FormData(quizForm).get("barrio")
+        dinastia: new FormData(quizForm).get("dinastia"),
+        barrio: new FormData(quizForm).get("barrio"),
+        palacio: new FormData(quizForm).get("palacio"),
+        montana: new FormData(quizForm).get("montana")
       };
       let score = 0;
       if (answers.rio === "han") score++;
-      if (answers.moneda === "won") score++;
+      if (answers.dinastia === "joseon") score++;
       if (answers.barrio === "bukchon") score++;
+      if (answers.palacio === "gyeongbokgung") score++;
+      if (answers.montana === "bukhansan") score++;
 
-      if (!answers.rio || !answers.moneda || !answers.barrio) {
-        quizResult.textContent = "Responde las tres preguntas antes de comprobar.";
+      if (!answers.rio || !answers.dinastia || !answers.barrio || !answers.palacio || !answers.montana) {
+        quizResult.textContent = "Responde las cinco preguntas antes de comprobar.";
         quizResult.style.color = "#b34f43";
       } else {
-        quizResult.textContent = `Resultado: ${score} de 3 respuestas correctas.`;
-        quizResult.style.color = score === 3 ? "#27704f" : "#b34f43";
+        const message = score === 5
+          ? " ¡Excelente! Reconoces los principales símbolos históricos y naturales de Seúl."
+          : score >= 3
+            ? " Buen resultado. Repasa los palacios, barrios tradicionales y el entorno natural."
+            : " Sigue explorando: consulta la información de la página principal y vuelve a intentarlo.";
+        quizResult.textContent = `Resultado: ${score} de 5 respuestas correctas.${message}`;
+        quizResult.style.color = score >= 3 ? "#27704f" : "#b34f43";
       }
     });
   }

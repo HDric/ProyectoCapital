@@ -43,23 +43,36 @@
           <h2 id="quiz-title">Mini evaluación</h2>
         </div>
         <form id="quiz-form" novalidate>
+          <p class="quiz-description">Esta breve evaluación reúne información sobre la geografía, la historia y los lugares representativos de Seúl.</p>
           <fieldset>
-            <legend>1. ¿A orillas de qué río se ubica Seúl?</legend>
+            <legend>1. ¿Qué río atraviesa Seúl y divide la ciudad en zonas norte y sur?</legend>
             <label><input type="radio" name="rio" value="han" required> Río Han</label>
             <label><input type="radio" name="rio" value="taedong"> Río Taedong</label>
             <label><input type="radio" name="rio" value="mekong"> Río Mekong</label>
           </fieldset>
           <fieldset>
-            <legend>2. ¿Qué moneda se utiliza en Corea del Sur?</legend>
-            <label><input type="radio" name="moneda" value="yen"> Yen</label>
-            <label><input type="radio" name="moneda" value="won" required> Won</label>
-            <label><input type="radio" name="moneda" value="yuan"> Yuan</label>
+            <legend>2. ¿Qué institución histórica gobernó Corea desde Seúl durante la dinastía Joseon?</legend>
+            <label><input type="radio" name="dinastia" value="ming"> La dinastía Ming</label>
+            <label><input type="radio" name="dinastia" value="joseon" required> La dinastía Joseon</label>
+            <label><input type="radio" name="dinastia" value="shilla"> La dinastía Silla</label>
           </fieldset>
           <fieldset>
-            <legend>3. ¿Cuál de estos es un barrio tradicional de Seúl?</legend>
+            <legend>3. ¿Qué barrio conserva casas tradicionales hanok de estilo coreano?</legend>
             <label><input type="radio" name="barrio" value="bukchon" required> Bukchon</label>
             <label><input type="radio" name="barrio" value="shibuya"> Shibuya</label>
             <label><input type="radio" name="barrio" value="chinatown"> Chinatown de Bangkok</label>
+          </fieldset>
+          <fieldset>
+            <legend>4. ¿Cuál de estos palacios fue construido por la dinastía Joseon?</legend>
+            <label><input type="radio" name="palacio" value="gyeongbokgung" required> Gyeongbokgung</label>
+            <label><input type="radio" name="palacio" value="tajmahal"> Taj Mahal</label>
+            <label><input type="radio" name="palacio" value="versalles"> Palacio de Versalles</label>
+          </fieldset>
+          <fieldset>
+            <legend>5. ¿Qué área verde montañosa ofrece senderos cerca de Seúl?</legend>
+            <label><input type="radio" name="montana" value="fuji"> Monte Fuji</label>
+            <label><input type="radio" name="montana" value="bukhansan" required> Parque nacional de Bukhansan</label>
+            <label><input type="radio" name="montana" value="everest"> Monte Everest</label>
           </fieldset>
           <button class="button button-primary" type="submit">Comprobar respuestas</button>
           <p id="quiz-result" class="form-result" role="status" aria-live="polite"></p>
