@@ -56,7 +56,7 @@
         </header>
         <div class="gallery-info-grid">
           <article>
-            <img src="image/rio-han-seul.jpg" alt="Bicicletas junto al río Han y un puente iluminado de Seúl por la noche">
+            <img src="image/rio-han-seul.jpg" alt="Bicicletas junto al río Han y un puente iluminado de Seúl por la noche" loading="lazy" decoding="async">
             <div>
               <span>01</span>
               <h3>Río Han</h3>
@@ -65,7 +65,7 @@
             </div>
           </article>
           <article>
-            <img src="image/palacio-joseon.jpg" alt="Salón Jibokjae, con arquitectura tradicional, en el palacio Gyeongbokgung">
+            <img src="image/palacio-joseon.jpg" alt="Salón Jibokjae, con arquitectura tradicional, en el palacio Gyeongbokgung" loading="lazy" decoding="async">
             <div>
               <span>02</span>
               <h3>Dinastía Joseon</h3>
@@ -75,8 +75,8 @@
           </article>
           <article>
             <div class="gallery-info-images">
-              <img src="image/bukchon-hanok-seul.jpg" alt="Vista de los tejados hanok del barrio de Bukchon al atardecer">
-              <img src="image/gyeongbokgung-seul.jpg" alt="Pabellón Gyeonghoeru reflejado en el estanque del palacio Gyeongbokgung">
+              <img src="image/bukchon-hanok-seul.jpg" alt="Vista de los tejados hanok del barrio de Bukchon al atardecer" loading="lazy" decoding="async">
+              <img src="image/gyeongbokgung-seul.jpg" alt="Pabellón Gyeonghoeru reflejado en el estanque del palacio Gyeongbokgung" loading="lazy" decoding="async">
             </div>
             <div>
               <span>03</span>
@@ -86,7 +86,7 @@
             </div>
           </article>
           <article>
-            <img src="image/bukhansan-seul.jpg?v=3" alt="Montañas verdes de Bukhansan en Seúl">
+            <img src="image/bukhansan-seul.jpg?v=3" alt="Montañas verdes de Bukhansan en Seúl" loading="lazy" decoding="async">
             <div>
               <span>04</span>
               <h3>Naturaleza urbana</h3>
@@ -97,7 +97,7 @@
       </section>
       <div class="gallery-grid" id="gallery-grid">
         <figure class="gallery-card" data-category="tradicion">
-          <img src="https://images.unsplash.com/photo-1548115184-bc6544d06a58?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Arquitectura tradicional coreana junto a un paisaje urbano">
+          <img src="https://images.unsplash.com/photo-1548115184-bc6544d06a58?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Edificios tradicionales coreanos junto a construcciones modernas" loading="lazy" decoding="async">
           <figcaption>
             <span>01</span>
             <div>
@@ -107,7 +107,7 @@
           </figcaption>
         </figure>
         <figure class="gallery-card gallery-wide" data-category="ciudad">
-          <img src="image/seul-nocturno.jpg" alt="Vista nocturna de Seúl desde la montaña Namsan">
+          <img src="image/seul-nocturno.jpg" alt="Horizonte de Seúl iluminado por la noche desde la montaña Namsan" loading="lazy" decoding="async">
           <figcaption>
             <span>02</span>
             <div>
@@ -118,7 +118,7 @@
           </figcaption>
         </figure>
         <figure class="gallery-card" data-category="naturaleza">
-          <img src="image/bukhansan-seul.jpg?v=3" alt="Montañas verdes de Bukhansan en Seúl">
+          <img src="image/bukhansan-seul.jpg?v=3" alt="Sendero y montañas cubiertas de vegetación en el parque nacional de Bukhansan" loading="lazy" decoding="async">
           <figcaption>
             <span>03</span>
             <div>
@@ -128,7 +128,7 @@
           </figcaption>
         </figure>
         <figure class="gallery-card" data-category="ciudad">
-          <img src="image/gangnam-seul.jpg" alt="Vista de Gangnam-gu desde un edificio de oficinas en Yeoksam, Seúl">
+          <img src="image/gangnam-seul.jpg" alt="Vista panorámica de edificios de oficinas y calles en Gangnam-gu, desde Yeoksam" loading="lazy" decoding="async">
           <figcaption>
             <span>04</span>
             <div>
@@ -141,17 +141,26 @@
           </figcaption>
         </figure>
         <figure class="gallery-card" data-category="tradicion">
-          <model-viewer src="image/a_fusion_korean_house_-_hanok.glb" alt="Modelo 3D de una casa hanok tradicional coreana" aria-label="Modelo 3D interactivo de una casa hanok tradicional coreana" camera-controls touch-action="pan-y" loading="lazy"></model-viewer>
+          <model-viewer id="modelo-hanok"
+                        src="image/a_fusion_korean_house_-_hanok.glb"
+                        alt="Modelo 3D de una casa hanok tradicional coreana"
+                        role="img"
+                        aria-label="Modelo 3D interactivo de una casa hanok tradicional coreana"
+                        aria-describedby="descripcion-hanok"
+                        camera-controls
+                        touch-action="pan-y"
+                        loading="lazy"
+                        tabindex="0"></model-viewer>
           <figcaption>
             <span>05</span>
             <div>
               <h3>Casas de hanok</h3>
-              <p>Casas tradicionales entre las pendientes de la ciudad.</p>
+              <p id="descripcion-hanok">Casa tradicional coreana con tejado inclinado y patio interior. Usa las flechas o arrastra para girar el modelo si el lector no anuncia su descripción visual.</p>
             </div>
           </figcaption>
         </figure>
         <figure class="gallery-card" data-category="ciudad">
-          <img src="image/vida-nocturna-seul.jpg" alt="Puestos y visitantes en el mercado nocturno de Myeongdong, Seúl">
+          <img src="image/vida-nocturna-seul.jpg" alt="Puestos iluminados y visitantes en el mercado nocturno de Myeongdong, Seúl" loading="lazy" decoding="async">
           <figcaption>
             <span>06</span>
             <div>
