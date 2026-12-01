@@ -27,6 +27,29 @@ body {
   line-height: 1.6;
 }
 
+/* Legibilidad para personas con baja visión */
+body {
+  font-size: 100%;
+  text-size-adjust: 100%;
+  -webkit-text-size-adjust: 100%;
+}
+
+p,
+td,
+th,
+label,
+legend,
+button,
+input,
+select {
+  line-height: 1.6;
+}
+
+a {
+  text-decoration-thickness: max(1px, 0.08em);
+  text-underline-offset: 0.16em;
+}
+
 img {
   display: block;
   max-width: 100%;
@@ -75,8 +98,37 @@ h3 {
 }
 
 :focus-visible {
-  outline: 3px solid var(--gold);
-  outline-offset: 3px;
+  outline: 4px solid #735700;
+  outline-offset: 4px;
+  box-shadow: 0 0 0 2px white;
+}
+
+.eyebrow {
+  font-size: 14px;
+}
+
+.brand small,
+.feature-card p,
+.culture-grid p,
+.gallery-card p,
+.gallery-info-grid p,
+.quiz-description,
+.route-result p,
+.field label,
+fieldset label {
+  color: #4f5955;
+}
+
+.site-footer p:not(.footer-brand) {
+  color: #e1e8e4;
+}
+
+.main-nav a,
+.site-footer nav a,
+.text-link,
+.image-credit a,
+tfoot a {
+  text-decoration: underline;
 }
 
 /* Cabecera y navegación */
@@ -169,7 +221,9 @@ h3 {
   display: none;
   border: 0;
   background: transparent;
-  padding: 8px;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 10px;
 }
 
 .menu-toggle > span:not(.sr-only) {
@@ -251,6 +305,7 @@ h3 {
   font-size: 14px;
   text-decoration: none;
   cursor: pointer;
+  min-width: 44px;
 }
 
 .button-primary {
@@ -961,5 +1016,41 @@ fieldset input {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
+  }
+}
+
+@media (forced-colors: active) {
+  :focus-visible {
+    outline: 3px solid Highlight;
+  }
+
+  .button,
+  .filter-button,
+  .menu-toggle,
+  input,
+  select {
+    border: 2px solid ButtonText;
+  }
+
+  .main-nav a.active,
+  .filter-button.active {
+    border: 3px solid Highlight;
+  }
+}
+
+@media (max-width: 680px), (max-height: 500px) {
+  .main-nav a,
+  .site-footer nav a,
+  .filter-button,
+  fieldset label,
+  .field input,
+  .field select {
+    min-height: 44px;
+  }
+
+  .main-nav a,
+  .filter-button {
+    display: inline-flex;
+    align-items: center;
   }
 }
