@@ -34,7 +34,7 @@
       </nav>
     </div>
   </header>
-  <main id="contenido">
+  <main id="contenido" tabindex="-1">
     <header class="page-banner">
       <p class="eyebrow">GALERÍA VISUAL</p>
       <h1>Miradas de Seúl</h1>
@@ -48,6 +48,7 @@
         <button class="filter-button" type="button" data-filter="ciudad" aria-pressed="false">Ciudad</button>
         <button class="filter-button" type="button" data-filter="naturaleza" aria-pressed="false">Naturaleza</button>
       </div>
+      <p id="gallery-status" class="sr-only" role="status" aria-live="polite"></p>
       <section class="gallery-info" aria-labelledby="informacion-galeria">
         <header class="section-heading">
           <p class="eyebrow">INFORMACIÓN CLAVE</p>
@@ -140,7 +141,7 @@
           </figcaption>
         </figure>
         <figure class="gallery-card" data-category="tradicion">
-          <model-viewer src="image/a_fusion_korean_house_-_hanok.glb" alt="Modelo 3D de una casa hanok tradicional coreana" camera-controls touch-action="pan-y" loading="lazy"></model-viewer>
+          <model-viewer src="image/a_fusion_korean_house_-_hanok.glb" alt="Modelo 3D de una casa hanok tradicional coreana" aria-label="Modelo 3D interactivo de una casa hanok tradicional coreana" camera-controls touch-action="pan-y" loading="lazy"></model-viewer>
           <figcaption>
             <span>05</span>
             <div>

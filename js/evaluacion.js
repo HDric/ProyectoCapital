@@ -22,7 +22,21 @@ document.addEventListener("DOMContentLoaded", () => {
       if (!answers.rio || !answers.dinastia || !answers.barrio || !answers.palacio || !answers.montana) {
         quizResult.textContent = "Responde las cinco preguntas antes de comprobar.";
         quizResult.style.color = "#b34f43";
+        quizForm.querySelectorAll("fieldset").forEach((fieldset) => {
+          const hasAnswer = fieldset.querySelector("input:checked");
+          fieldset.querySelectorAll("input").forEach((input) => {
+            input.setAttribute("aria-invalid", hasAnswer ? "false" : "true");
+          });
+        });
+        const unansweredFieldset = Array.from(quizForm.querySelectorAll("fieldset"))
+          .find((fieldset) => !fieldset.querySelector("input:checked"));
+        if (unansweredFieldset) {
+          unansweredFieldset.querySelector("input")?.focus();
+        }
       } else {
+        quizForm.querySelectorAll("input").forEach((input) => {
+          input.removeAttribute("aria-invalid");
+        });
         const message = score === 5
           ? " ¡Excelente! Reconoces los principales símbolos históricos y naturales de Seúl."
           : score >= 3
