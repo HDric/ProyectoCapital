@@ -904,6 +904,15 @@ fieldset input {
   object-fit: cover;
 }
 
+.gallery-info-images {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.gallery-info-images img {
+  height: 190px;
+}
+
 .gallery-info-grid article > div {
   padding: 20px;
 }
@@ -925,6 +934,16 @@ fieldset input {
   font-size: 14px;
 }
 
+.image-credit {
+  display: block;
+  margin-top: 12px;
+  font-size: 11px;
+  line-height: 1.4;
+}
+
+.image-credit a {
+  color: #65706b;
+}
 
 .culture-grid article h3 {
   color: var(--forest);
